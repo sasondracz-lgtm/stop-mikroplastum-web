@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mikroplasty: Tichá hrozba</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+    header { background-color: #006d77; color: white; padding: 2rem; text-align: center; }
+    section { padding: 2rem; max-width: 800px; margin: auto; }
+    h2 { color: #006d77; }
+    ul { padding-left: 1.2rem; }
+    footer { background-color: #006d77; color: white; text-align: center; padding: 1rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mikroplasty: Tichá hrozba</h1>
+    <p>Autor: Ondřej Janský</p>
+  </header>
+
+  <section>
+    <h2>Co jsou mikroplasty?</h2>
+    <p>Mikroplasty jsou drobné plastové částice menší než 5 mm, které vznikají rozpadem větších plastových výrobků nebo jsou záměrně vyráběny pro použití v kosmetice, čisticích prostředcích či průmyslu.</p>
+  </section>
+
+  <section>
+    <h2>Jak škodí našemu zdraví?</h2>
+    <p>Mikroplasty mohou pronikat do našeho těla a ovlivňovat hormonální rovnováhu, způsobovat zánětlivé reakce a narušovat činnost imunitního systému. Některé látky v plastech jsou spojovány s rizikem rakoviny nebo neplodnosti.</p>
+  </section>
+
+  <section>
+    <h2>Kde se s mikroplasty setkáváme?</h2>
+    <ul>
+      <li>🔪 Plastové prkénko na krájení – při opotřebení se mohou uvolňovat částice</li>
+      <li>🍱 Ohřívání jídla v plastové krabičce – teplo uvolňuje mikroplasty do pokrmu</li>
+      <li>🥤 Pití z plastových lahví – zejména při opakovaném použití</li>
+      <li>🧼 Kosmetika a peelingy – obsahují mikroplasty jako abrazivní složku</li>
+      <li>🌊 Voda z kohoutku nebo balená – může obsahovat mikroplasty z prostředí</li>
+    </ul>
+    <p>Mikroplasty se dostávají do našeho těla především konzumací potravin, pitím vody, vdechováním vzduchu nebo kontaktem s plastovými předměty.</p>
+  </section>
+
+  <section>
+    <h2>Zdravé alternativy a prevence</h2>
+    <ul>
+      <li>🌿 Používej bambusové nebo dřevěné prkénko místo plastového</li>
+      <li>🔥 Ohřívej jídlo ve skle nebo keramice, ne v plastových nádobách</li>
+      <li>💧 Pij vodu z skleněných nebo nerezových lahví</li>
+      <li>🧴 Vol kosmetiku bez mikroplastů – hledej označení „bez plastů“ nebo „natural“</li>
+      <li>🛍️ Vyhýbej se jednorázovým plastům – používej látkové tašky, kovová brčka, skleněné nádoby</li>
+      <li>📚 Informuj se a sdílej osvětu – každý krok se počítá</li>
+    </ul>
+    <p>Malé změny v každodenním životě mohou výrazně snížit množství mikroplastů, které přijímáme.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ondřej Janský | Vytvořeno pro osvětu o mikroplastech</p>
+  </footer>
+
+</body>
+</html>
